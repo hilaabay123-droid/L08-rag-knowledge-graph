@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-09T15:06:00.896927+00:00",
+      "input_tokens": 55377,
+      "output_tokens": 0,
+      "files": 2
+    },
+    {
+      "date": "2026-12-09T15:09:32.072231+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 1,
+      "note": "data-only rebuild; scripted extraction from nobel.xlsx, no LLM"
+    }
+  ],
+  "total_input_tokens": 55377,
+  "total_output_tokens": 0
+}

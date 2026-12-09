@@ -1,0 +1,18 @@
+# Excel lock files
+~$*.xlsx
+
+# Backup copy (not part of the submission)
+nobel-backup.xlsx
+
+# Python / temp
+__pycache__/
+*.tmp
+
+# Cache folders (graphify and others)
+cache/
+.cache/
+**/graphify-out/cache/
+
+# graphify local state: contains local paths (Windows username)
+**/graphify-out/.graphify_python
+**/graphify-out/.graphify_root
