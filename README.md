@@ -1,5 +1,7 @@
 # L08 - RAG, knowledge graphs and agent collaboration
 
+Group code: hilaab26 | Submitted by: Hila Abay (individual)
+
 **Generative AI course - Dr. Yoram Segal**
 
 ---
